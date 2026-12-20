@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Câmera Flutuante</string>
+    <string name="title">Câmera por cima dos apps</string>
+    <string name="subtitle">Arraste para mover. Puxe o canto ou use dois dedos para redimensionar. Toque na câmera para mostrar os botões.</string>
+    <string name="controls_title">Controles na tela</string>
+    <string name="controls_auto">Ocultar sozinho</string>
+    <string name="controls_auto_hint">Somem depois de 2 segundos. Ficam visíveis enquanto você redimensiona.</string>
+    <string name="controls_always">Sempre visíveis</string>
+    <string name="controls_always_hint">Botões e canto de redimensionar ficam na câmera.</string>
+    <string name="controls_hidden">Remover da tela</string>
+    <string name="controls_hidden_hint">Sem botões. Toque duas vezes para trocar a câmera. Feche pela notificação.</string>
+    <string name="controls_selected">Selecionado</string>
+    <string name="perm_overlay">Sobrepor outros apps</string>
+    <string name="perm_camera">Câmera</string>
+    <string name="perm_notifications">Notificação</string>
+    <string name="status_ok">Liberado</string>
+    <string name="status_missing">Falta liberar</string>
+    <string name="open_camera">Abrir câmera flutuante</string>
+    <string name="camera_on">Câmera ligada. Ela fica por cima desta tela e dos outros apps.</string>
+    <string name="close_camera">Fechar câmera</string>
+    <string name="notification_title">Câmera flutuante ligada</string>
+    <string name="notification_text">Toque para voltar ao app. A câmera continua por cima da tela.</string>
+    <string name="notification_stop">Fechar</string>
+    <string name="switch_camera">Trocar câmera</string>
+    <string name="close_overlay">Fechar</string>
+    <string name="resize_handle">Redimensionar</string>
+    <string name="need_camera">Libere a câmera para abrir o preview.</string>
+    <string name="need_overlay">Libere “sobrepor outros apps” para a câmera flutuar.</string>
+    <string name="camera_error">Não consegui abrir essa câmera.</string>
+</resources>
